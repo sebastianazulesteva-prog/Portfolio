@@ -191,7 +191,7 @@
     .seal.is-looking, .seal.is-looking img{ transition-duration:0.18s; }
 
     /* ─── STORY ─── the short description, as on pendant.html. */
-    .story{ max-width:760px; margin:0 auto 4rem; padding:3rem 3.5rem; background:#fffdf8; border-radius:6px; box-shadow:0 12px 40px rgba(29,40,80,0.08); }
+    .story{ max-width:760px; margin:3rem auto 4rem; position:relative; z-index:1; padding:3rem 3.5rem; background:#fffdf8; border-radius:6px; box-shadow:0 12px 40px rgba(29,40,80,0.08); }
     /* Lora, his pick: the story is his own voice, so it gets a warmer,
        book-like face on a white card instead of the page's UI sans. */
     .story p{ font-family:'Lora', Georgia, serif; font-size:1.08rem; line-height:1.8; color:var(--ink-soft); }
@@ -368,7 +368,7 @@
       .meta-item{ min-width:0; padding:1rem 0.4rem; }
       .meta-label{ font-size:0.55rem; }
       .meta-value{ font-size:0.82rem; }
-      .story{ margin:0 1rem 3rem; padding:2rem 1.4rem; }
+      .story{ margin:2rem 1rem 3rem; padding:2rem 1.4rem; }
       .timeline-head{ padding:0 1rem 2rem; }
       .chapter-inner{ padding:3rem 1rem 3rem 2.6rem; }
       .chapter-inner::before{ left:1rem; }
@@ -436,6 +436,24 @@
       <h1 class="hero-title">Loading<em>.</em></h1>
     </header>
 
+    <!-- ✎ DESCRIPTION. His own account, dictated and lightly polished; keep
+         his voice if editing. The kernel video is linked here rather than
+         shown as a tile, by request. -->
+    <div class="story">
+      <p>This project started after one of my many passion-fueled YouTube deep dives, when I came across <a href="https://youtu.be/JheGL6uSF-4" target="_blank" rel="noopener" data-preview-img="https://i.ytimg.com/vi/JheGL6uSF-4/hq720.jpg" data-preview-label="I Made a Graph of Wikipedia · adumb · YouTube">a graph of Wikipedia</a>. That idea fascinated me, and the final image of the graph is still entrancing to this day. The feeling I get is like looking up at a starry night: there is a real sense of awe that comes from the graph, which Google, and nowadays LLMs, strip away.</p>
+      <p>However, code was far from my immediate passions in high school, so any hope of expanding on that project drifted to the back of my mind.</p>
+      <p>Years passed without my thinking of the wiki graph, until I stumbled into taking <strong>Virtual People</strong> at Stanford. Dr. Bailenson is far from a VR absolutist; he believes in using VR/XR in targeted, impactful ways, and giving people a sense of awe is one of them. I immediately thought of a Greek classics course I'd taken three years prior, when I was required to go to the library for my research. While I still don't understand how anyone got any research done at those speeds, I had one moment that made the whole thing wonderful.</p>
+      <p>I didn't find what I was looking for.</p>
+      <p>I found something better, in a book right beside it.</p>
+      <p>That sense of serendipitous discovery, of finding something you'd never expected just by being able to see the surrounding context, was absolutely wonderful. The surrounding context... now where had I seen that before... YES, the wiki graph.</p>
+      <p>So throughout the course, my project was to really flesh out this idea, and I edited a small video of what it could look like <a class="jump" href="#concept-video" data-preview-video="images/loading-concept.mp4" data-preview-img="images/loading-concept-poster.jpg" data-preview-label="Concept video, 2025 · click to jump down">Watch ↓</a>. But it was just a dream, and I definitely couldn't build it myself.</p>
+      <p>That changed a year later, after I jumped into <a href="rbv.html" data-preview-video="images/rbv-disco-card.mp4" data-preview-img="images/rbv-disco-card-poster.jpg" data-preview-label="Reality Becomes Virtual · Stanford VHIL" data-preview-arrow>RBV, Reality Becomes Virtual</a>, a project at the Virtual Human Interaction Lab.</p>
+      <p>Seeing how powerful AI coding agents had become, I had this intoxicating sense that anything was possible. Then came a crash course on vector embeddings for my AI governance class, and the marvelous little insights that arise from them. They gave me a sense of what could be the foundation for the 3D graph my project needed.</p>
+      <p>After many more explorations into APIs, vector spaces, and the amazing 3D data visualizations that already exist, it came to life <a class="jump" href="#first-night" data-preview-video="images/loading-first-night.mp4" data-preview-img="images/loading-first-night-poster.jpg" data-preview-label="First test · click to jump down">Watch ↓</a>.</p>
+      <p>I'm still at the beginning, and for now it's a passion project. But without a doubt, this is how future research will look. There is just too much information, and too much capability gained from a third dimension, that our flat screens can't offer.</p>
+      <p class="story-close">A web of all human knowledge that surrounds you like a starry night.</p>
+    </div>
+
     <figure class="hero-shot">
       <img class="plate" src="images/loading-silicon-valley-web.jpg" alt="Seen through the headset in a large, bright study space: a green web of spheres centred on a ringed Silicon Valley node, its card open on the right, with a blue web of people and companies behind it" width="1600" height="900">
       <!-- ✎ EASTER EGG. The app icon is built as a visionOS layered icon
@@ -457,24 +475,6 @@
       <div class="meta-item"><div class="meta-label">Platform</div><div class="meta-value">Apple Vision Pro</div></div>
       <div class="meta-item"><div class="meta-label">Built with</div><div class="meta-value">Claude, Gemini, ChatGPT</div></div>
       <div class="meta-item"><div class="meta-label">Data</div><div class="meta-value">Wikidata</div></div>
-    </div>
-
-    <!-- ✎ DESCRIPTION. His own account, dictated and lightly polished; keep
-         his voice if editing. The kernel video is linked here rather than
-         shown as a tile, by request. -->
-    <div class="story">
-      <p>This project started after one of my many passion-fueled YouTube deep dives, when I came across <a href="https://youtu.be/JheGL6uSF-4" target="_blank" rel="noopener" data-preview-img="https://i.ytimg.com/vi/JheGL6uSF-4/hq720.jpg" data-preview-label="I Made a Graph of Wikipedia · adumb · YouTube">a graph of Wikipedia</a>. That idea fascinated me, and the final image of the graph is still entrancing to this day. The feeling I get is like looking up at a starry night: there is a real sense of awe that comes from the graph, which Google, and nowadays LLMs, strip away.</p>
-      <p>However, code was far from my immediate passions in high school, so any hope of expanding on that project drifted to the back of my mind.</p>
-      <p>Years passed without my thinking of the wiki graph, until I stumbled into taking <strong>Virtual People</strong> at Stanford. Dr. Bailenson is far from a VR absolutist; he believes in using VR/XR in targeted, impactful ways, and giving people a sense of awe is one of them. I immediately thought of a Greek classics course I'd taken three years prior, when I was required to go to the library for my research. While I still don't understand how anyone got any research done at those speeds, I had one moment that made the whole thing wonderful.</p>
-      <p>I didn't find what I was looking for.</p>
-      <p>I found something better, in a book right beside it.</p>
-      <p>That sense of serendipitous discovery, of finding something you'd never expected just by being able to see the surrounding context, was absolutely wonderful. The surrounding context... now where had I seen that before... YES, the wiki graph.</p>
-      <p>So throughout the course, my project was to really flesh out this idea, and I edited a small video of what it could look like <a class="jump" href="#concept-video" data-preview-video="images/loading-concept.mp4" data-preview-img="images/loading-concept-poster.jpg" data-preview-label="Concept video, 2025 · click to jump down">Watch ↓</a>. But it was just a dream, and I definitely couldn't build it myself.</p>
-      <p>That changed a year later, after I jumped into <a href="rbv.html" data-preview-video="images/rbv-disco-card.mp4" data-preview-img="images/rbv-disco-card-poster.jpg" data-preview-label="Reality Becomes Virtual · Stanford VHIL" data-preview-arrow>RBV, Reality Becomes Virtual</a>, a project at the Virtual Human Interaction Lab.</p>
-      <p>Seeing how powerful AI coding agents had become, I had this intoxicating sense that anything was possible. Then came a crash course on vector embeddings for my AI governance class, and the marvelous little insights that arise from them. They gave me a sense of what could be the foundation for the 3D graph my project needed.</p>
-      <p>After many more explorations into APIs, vector spaces, and the amazing 3D data visualizations that already exist, it came to life <a class="jump" href="#first-night" data-preview-video="images/loading-first-night.mp4" data-preview-img="images/loading-first-night-poster.jpg" data-preview-label="First test · click to jump down">Watch ↓</a>.</p>
-      <p>I'm still at the beginning, and for now it's a passion project. But without a doubt, this is how future research will look. There is just too much information, and too much capability gained from a third dimension, that our flat screens can't offer.</p>
-      <p class="story-close">A web of all human knowledge that surrounds you like a starry night.</p>
     </div>
 
     <div class="timeline-head">

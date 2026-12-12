@@ -575,10 +575,18 @@
        so a portrait photo does not make its row ragged. */
     .tiles.single{ grid-template-columns:1fr; max-width:560px; }
 
-    /* Slip Door's 340px title column fits "Slip"; it does not fit
-       "Becomes" at full size, which ran into the video. */
-    .hero{ grid-template-columns:auto 1fr; }
-    @media(max-width:768px){ .hero{ grid-template-columns:1fr; } }
+    /* Story first, as on loading.html: the title now stands alone above
+       his story, and the video follows the story in its own row. The title
+       sits on the story card's left edge, and the video matches the meta
+       row's width below it. */
+    .hero{ display:block; max-width:760px; padding:4rem 0 0; }
+    .hero + .story{ margin-top:2.5rem; }
+    .hero-media{ max-width:min(1000px, calc(100% - 6rem)); margin:2.5rem auto 0; }
+    @media(max-width:768px){
+      .hero{ padding:2.5rem 1rem 0; }
+      .hero + .story{ margin-top:2rem; }
+      .hero-media{ max-width:none; margin:2rem 1rem 0; }
+    }
 
 
     /* ─── OCCLUSION SWITCH ─── a two-state pill above one video frame. */
@@ -891,7 +899,20 @@
     <div>
       <h1 class="hero-title">Reality<br><em>Becomes</em><br>Virtual</h1>
     </div>
+  </div>
 
+  <!-- ═══ STORY ═══ His own account, dictated and tightened; keep his voice
+       if editing. Each jump pill drops to the numbered section it names. -->
+  <div class="story">
+    <!-- The VHIL link lives in the sentence now; the separate black button
+         under the card was removed by request. "Virtual Becomes Reality"
+         links to its Steam page, the lab's 2021 app of its in-person tour. -->
+    <p>Dr. Bailenson had the idea for Reality Becomes Virtual (the sequel to <a href="https://store.steampowered.com/app/1658530/" target="_blank" rel="noopener" data-preview-img="https://cdn.akamai.steamstatic.com/steam/apps/1658530/header.jpg" data-preview-label="Virtual Becomes Reality · VHIL, 2021 · Steam">Virtual Becomes Reality</a>) for many years, and this past summer it came to life with a wonderful team from the <a href="https://vhil.stanford.edu/" target="_blank" rel="noopener">Virtual Human Interaction Lab</a> (Emmanuel Corona and Noé Chicas-Aranda).</p>
+    <p>The idea: networked headsets creating a social way to get a glimpse at the augmented reality that is coming. AR is the future that Meta, Snap, Apple and every big tech company are betting on, especially with the rise of AI.</p>
+    <p>Building from the foundation Dr. Bailenson envisioned and built, I've been completely captivated by this project, working deep into the night on many different parts of it: starting with making it more reliable <a class="jump" href="#reliable" data-preview-img="images/rbv-preview-reliable.jpg" data-preview-label="01 Reliable · click to jump down">01 ↓</a>, polishing its design language <a class="jump" href="#designed" data-preview-img="images/rbv-wheel-gens.jpg" data-preview-label="02 Designed · click to jump down">02 ↓</a>, and adding many new features <a class="jump" href="#new" data-preview-video="images/rbv-ball.mp4" data-preview-img="images/rbv-ball-poster.jpg" data-preview-label="03 New · click to jump down">03 ↓</a>.</p>
+  </div>
+
+  <div class="hero-media">
     <!-- ═══ HERO — the Disco beat ═══
          Tour 11 of the 2026-10-18 tour demo, 13 s to 35 s: a few seconds of
          the party going, then the host hits Pause and walks through the frozen
@@ -918,18 +939,7 @@
     <div class="meta-item"><div class="meta-label">Built with</div><div class="meta-value">Unity, Claude Code</div></div>
   </div>
 
-  <!-- ═══ STORY ═══ His own account, dictated and tightened; keep his voice
-       if editing. Each jump pill drops to the numbered section it names. -->
-  <div class="story">
-    <!-- The VHIL link lives in the sentence now; the separate black button
-         under the card was removed by request. "Virtual Becomes Reality"
-         links to its Steam page, the lab's 2021 app of its in-person tour. -->
-    <p>Dr. Bailenson had the idea for Reality Becomes Virtual (the sequel to <a href="https://store.steampowered.com/app/1658530/" target="_blank" rel="noopener" data-preview-img="https://cdn.akamai.steamstatic.com/steam/apps/1658530/header.jpg" data-preview-label="Virtual Becomes Reality · VHIL, 2021 · Steam">Virtual Becomes Reality</a>) for many years, and this past summer it came to life with a wonderful team from the <a href="https://vhil.stanford.edu/" target="_blank" rel="noopener">Virtual Human Interaction Lab</a> (Emmanuel Corona and Noé Chicas-Aranda).</p>
-    <p>The idea: networked headsets creating a social way to get a glimpse at the augmented reality that is coming. AR is the future that Meta, Snap, Apple and every big tech company are betting on, especially with the rise of AI.</p>
-    <p>Building from the foundation Dr. Bailenson envisioned and built, I've been completely captivated by this project, working deep into the night on many different parts of it: starting with making it more reliable <a class="jump" href="#reliable" data-preview-img="images/rbv-preview-reliable.jpg" data-preview-label="01 Reliable · click to jump down">01 ↓</a>, polishing its design language <a class="jump" href="#designed" data-preview-img="images/rbv-wheel-gens.jpg" data-preview-label="02 Designed · click to jump down">02 ↓</a>, and adding many new features <a class="jump" href="#new" data-preview-video="images/rbv-ball.mp4" data-preview-img="images/rbv-ball-poster.jpg" data-preview-label="03 New · click to jump down">03 ↓</a>.</p>
-  </div>
-
-  <div style="height:3.5rem"></div>
+  <div style="height:2rem"></div>
 
   <!-- ═══ MY THREE CONTRIBUTIONS ═══
        He asked for the page to stop being "willy-nilly": three numbered

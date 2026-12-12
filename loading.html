@@ -308,25 +308,6 @@
     body.accessible .sheet{ font-family:var(--sans); }
     .chapter .docs-caption{ margin-top:1.2rem; font-family:var(--serif); font-style:italic; font-size:1.05rem; color:var(--ink-soft); }
 
-    /* ─── HOW I BUILD IT ───
-       The four steps sit side by side and scroll sideways, by request, so
-       the chapter stays short. A copper rule runs along the top with a dot
-       per step; cards snap into place. No motion of its own. */
-    .loop{ list-style:none; margin-top:1.6rem; display:flex; align-items:flex-start; gap:1.2rem; overflow-x:auto; scroll-snap-type:x mandatory; padding:6px 0 1rem; scrollbar-width:thin; scrollbar-color:var(--copper-soft) transparent; }
-    .loop:focus-visible{ outline-offset:6px; }
-    .loop-step{ position:relative; flex:0 0 min(24rem, 86%); scroll-snap-align:start; padding-top:1.4rem; border-top:1px solid var(--copper-soft); }
-    /* Ideate carries three times the text of any other step, so it gets
-       the full column; that keeps all four cards near the same height. */
-    .loop-step:first-child{ flex-basis:min(44rem, 92%); }
-    .loop-step:not(:last-child){ margin-right:-1.2rem; padding-right:1.2rem; }
-    .loop-step::before{ content:''; position:absolute; left:0; top:-5px; width:9px; height:9px; border-radius:50%; background:var(--copper); }
-    .chapter .loop-kicker{ font-family:var(--serif); font-weight:600; font-size:1.15rem; line-height:1.3; color:var(--ink); margin-bottom:0.35rem; }
-    .chapter .loop-step p{ font-size:0.95rem; line-height:1.7; }
-    .chapter .loop-step p + p{ margin-top:0.5rem; }
-    .loop-step a{ color:var(--ink); text-decoration-color:var(--copper); text-underline-offset:3px; }
-    .chapter .loop-hint{ margin-top:0.4rem; font-size:0.7rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-faint); }
-    .granola{ width:1.15em; height:1.15em; border-radius:4px; vertical-align:-0.2em; margin-right:0.25em; }
-
     .next .chapter-inner > p:not(.chapter-date){ font-family:var(--serif); font-size:1.5rem; color:var(--ink); }
 
     /* ─── NEXT: THREE PILLARS ─── */
@@ -456,7 +437,7 @@
     </header>
 
     <figure class="hero-shot">
-      <img class="plate" src="images/loading-basketball-bagged-node-early-example.jpg" alt="Seen through the headset at night: a gold web of spheres and lines radiating from one bright node across a dark attic room, with a blue web around it and the search window floating to the left" width="1600" height="900">
+      <img class="plate" src="images/loading-silicon-valley-web.jpg" alt="Seen through the headset in a large, bright study space: a green web of spheres centred on a ringed Silicon Valley node, its card open on the right, with a blue web of people and companies behind it" width="1600" height="900">
       <!-- ✎ EASTER EGG. The app icon is built as a visionOS layered icon
            (Back: cream paper; Front: the spiral), and here it moves the way
            it does on the headset when you look at it: it lifts, tilts
@@ -475,18 +456,25 @@
       <div class="meta-item"><div class="meta-label">Team</div><div class="meta-value">Solo project</div></div>
       <div class="meta-item"><div class="meta-label">Platform</div><div class="meta-value">Apple Vision Pro</div></div>
       <div class="meta-item"><div class="meta-label">Built with</div><div class="meta-value">Claude, Gemini, ChatGPT</div></div>
+      <div class="meta-item"><div class="meta-label">Data</div><div class="meta-value">Wikidata</div></div>
     </div>
 
     <!-- ✎ DESCRIPTION. His own account, dictated and lightly polished; keep
          his voice if editing. The kernel video is linked here rather than
          shown as a tile, by request. -->
     <div class="story">
-      <p>This project started after one of my many passion-fueled YouTube deep dives, when I came across <a href="https://youtu.be/JheGL6uSF-4" target="_blank" rel="noopener" data-preview-img="https://i.ytimg.com/vi/JheGL6uSF-4/hq720.jpg" data-preview-label="I Made a Graph of Wikipedia · adumb · YouTube">a graph of Wikipedia</a>, a video that blew up years ago. That idea fascinated me. To me, Wikipedia stood in for all of human knowledge, and here was a new way to see it, and most importantly, how every piece connected to one another.</p>
-      <p>Even back then, from high school on, I wanted to walk through that graph and feel the wonder and connection in it. It was almost like looking up at a starry night and feeling that sense of awe, but around human knowledge. Building something I could actually walk through, something that made the idea concrete, was not something I could even envision.</p>
-      <p>Then I was lucky enough to explore it further in <strong>Virtual People</strong> at Stanford. I got to really flesh out what it could be, writing up ethics reports and the overall idea of the project, and editing a video by hand to bring the idea into the world <a class="jump" href="#concept-video" data-preview-video="images/loading-concept.mp4" data-preview-img="images/loading-concept-poster.jpg" data-preview-label="Concept video, 2025 · click to jump down">Watch ↓</a>. But it was just a dream, and I definitely couldn't build it myself.</p>
-      <p>That changed after I jumped into <a href="rbv.html" data-preview-video="images/rbv-disco-card.mp4" data-preview-img="images/rbv-disco-card-poster.jpg" data-preview-label="Reality Becomes Virtual · Stanford VHIL" data-preview-arrow>RBV, Reality Becomes Virtual</a>, a project at the Virtual Human Interaction Lab. Seeing how powerful AI agents had become, I wanted to find out if the idea I had built up could become real. After many more explorations into APIs, the vector spaces AI uses to hold ideas, the sources of data I could pull from, and the 3D visualizations that already exist, it came to life <a class="jump" href="#first-night" data-preview-video="images/loading-first-night.mp4" data-preview-img="images/loading-first-night-poster.jpg" data-preview-label="First test · click to jump down">Watch ↓</a>.</p>
-      <p>Our current search strips facts of their surroundings, and I wanted something that puts them back. I wanted the feeling of going to the library as a kid for one book and finding, right next to it, a book that's even better.</p>
-      <p class="story-close">That is what I have been creating here: a web of all human knowledge that surrounds you like a starry night, free for you to explore.</p>
+      <p>This project started after one of my many passion-fueled YouTube deep dives, when I came across <a href="https://youtu.be/JheGL6uSF-4" target="_blank" rel="noopener" data-preview-img="https://i.ytimg.com/vi/JheGL6uSF-4/hq720.jpg" data-preview-label="I Made a Graph of Wikipedia · adumb · YouTube">a graph of Wikipedia</a>. That idea fascinated me, and the final image of the graph is still entrancing to this day. The feeling I get is like looking up at a starry night: there is a real sense of awe that comes from the graph, which Google, and nowadays LLMs, strip away.</p>
+      <p>However, code was far from my immediate passions in high school, so any hope of expanding on that project drifted to the back of my mind.</p>
+      <p>Years passed without my thinking of the wiki graph, until I stumbled into taking <strong>Virtual People</strong> at Stanford. Dr. Bailenson is far from a VR absolutist; he believes in using VR/XR in targeted, impactful ways, and giving people a sense of awe is one of them. I immediately thought of a Greek classics course I'd taken three years prior, when I was required to go to the library for my research. While I still don't understand how anyone got any research done at those speeds, I had one moment that made the whole thing wonderful.</p>
+      <p>I didn't find what I was looking for.</p>
+      <p>I found something better, in a book right beside it.</p>
+      <p>That sense of serendipitous discovery, of finding something you'd never expected just by being able to see the surrounding context, was absolutely wonderful. The surrounding context... now where had I seen that before... YES, the wiki graph.</p>
+      <p>So throughout the course, my project was to really flesh out this idea, and I edited a small video of what it could look like <a class="jump" href="#concept-video" data-preview-video="images/loading-concept.mp4" data-preview-img="images/loading-concept-poster.jpg" data-preview-label="Concept video, 2025 · click to jump down">Watch ↓</a>. But it was just a dream, and I definitely couldn't build it myself.</p>
+      <p>That changed a year later, after I jumped into <a href="rbv.html" data-preview-video="images/rbv-disco-card.mp4" data-preview-img="images/rbv-disco-card-poster.jpg" data-preview-label="Reality Becomes Virtual · Stanford VHIL" data-preview-arrow>RBV, Reality Becomes Virtual</a>, a project at the Virtual Human Interaction Lab.</p>
+      <p>Seeing how powerful AI coding agents had become, I had this intoxicating sense that anything was possible. Then came a crash course on vector embeddings for my AI governance class, and the marvelous little insights that arise from them. They gave me a sense of what could be the foundation for the 3D graph my project needed.</p>
+      <p>After many more explorations into APIs, vector spaces, and the amazing 3D data visualizations that already exist, it came to life <a class="jump" href="#first-night" data-preview-video="images/loading-first-night.mp4" data-preview-img="images/loading-first-night-poster.jpg" data-preview-label="First test · click to jump down">Watch ↓</a>.</p>
+      <p>I'm still at the beginning, and for now it's a passion project. But without a doubt, this is how future research will look. There is just too much information, and too much capability gained from a third dimension, that our flat screens can't offer.</p>
+      <p class="story-close">A web of all human knowledge that surrounds you like a starry night.</p>
     </div>
 
     <div class="timeline-head">
@@ -505,7 +493,7 @@
           <video class="lazy-video" aria-label="Clip from the Curiosity Engine concept video: a hand presses a red Enter Deep Exploration button on the floor, the room dims, and web pages and pictures about Squishmallows float around a plush toy" width="1280" height="720" muted loop playsinline disableRemotePlayback preload="none" poster="images/loading-concept-poster.jpg">
             <source src="images/loading-concept.mp4" type="video/mp4">
           </video>
-          <figcaption>The concept video, from way back in fall 2025.</figcaption>
+          <figcaption>The concept video, from fall 2025.</figcaption>
         </figure>
         <!-- ═══ CLASS DOCS ═══ excerpts of his two Virtual People assignments
              (the design document and the implementation plan), set as text
@@ -555,10 +543,11 @@
           <video class="lazy-video" aria-label="Recording from inside the headset at night: a search window and a floating keyboard, and webs of green spheres joined by lines growing in a dim bedroom lit by string lights" width="1280" height="720" muted loop playsinline disableRemotePlayback preload="none" poster="images/loading-first-night-poster.jpg">
             <source src="images/loading-first-night.mp4" type="video/mp4">
           </video>
+          <figcaption>The first test, in my room at night.</figcaption>
         </figure>
         <figure>
-          <img src="images/loading-headset-test.jpg" alt="Seen through the headset in daylight: a web around a Sergey Brin node with his card open, and beside it a To check panel listing tests, each with Pass and Fail buttons" width="1600" height="900" loading="lazy">
-          <figcaption>A newer build: the new immersion button, and photos in the orbs.</figcaption>
+          <img src="images/loading-basketball-bagged-node-early-example.jpg" alt="Seen through the headset at night: a gold web of spheres and lines radiating from one bright node across a dark attic room, with a blue web around it and the search window floating to the left" width="1600" height="900" loading="lazy">
+          <figcaption>An early build: one topic lit up gold inside the web around it.</figcaption>
         </figure>
         <div class="pair">
           <figure>
@@ -567,44 +556,30 @@
           </figure>
           <figure>
             <img src="images/loading-headset-bright.jpg" alt="A web centred on a ringed blue sphere for the United States, with its card open beside the search window, in a lit room with a pink couch" width="1200" height="675" loading="lazy">
-            <figcaption>The USA web.</figcaption>
+            <figcaption>Searching the United States, with its card open beside the search window.</figcaption>
           </figure>
         </div>
         <p class="after-figure">I design, test and merge. AI agents write the code.</p>
       </div>
     </section>
 
-    <!-- ═══ III. HOW I BUILD IT ═══ his process, from his own dictated
-         account (2026-10-31), lightly polished; keep his voice if editing.
-         A plain static timeline by request: it replaced a turning ring and
-         an animated card picker. -->
+    <!-- ═══ III. RIGHT NOW ═══ December 2026, out of the bedroom and into a
+         big, bright room. ✎ VIDEO. He is recording a new showcase video for
+         this chapter; it goes first, above the screenshots, as a lazy-video
+         figure like the ones in chapters I and II. -->
     <section class="chapter" aria-labelledby="ch3">
       <div class="chapter-inner">
         <span class="chapter-node" aria-hidden="true"></span>
-        <p class="chapter-date">October 2026</p>
-        <h3 id="ch3"><span class="numeral">III.</span>How I build it</h3>
-        <p>Loading gets made in loops: dream it up, build it, test it, fix it, and go again.</p>
-
-        <ol class="loop" tabindex="0" aria-label="How I build it, four steps; scrolls sideways">
-          <li class="loop-step">
-            <p class="loop-kicker">1 · Ideate</p>
-            <p>It starts in a variety of ways: drawing on paper, long voice messages, talking with people, thinking out loud. Inspiration comes from classes and from what's going on in the world. This project, for instance, was reignited by my AI governance class at Stanford. Learning how AI uses embeddings showed me there's a whole science of placing concepts in a multidimensional space, yet we still explore knowledge on flat, two-dimensional screens. That brought me back to the project from a year ago, in the <a href="#concept-video">video above</a>. The knowledge is already spatial; there just had to be a way to experience it.</p>
-            <p>I share everything with Claude, Gemini and ChatGPT. I describe roughly what I picture and where I imagine the data coming from, and ask for three different interpretations as real HTML mockups: 2D animations, layouts, or sketches of how it would pull in data. Then I refine and narrow it down.</p>
-          </li>
-          <li class="loop-step">
-            <p class="loop-kicker">2 · Build</p>
-            <p>Building a VR app with AI has its own problems. AI code means lots of hiccups and errors along the way. But with the right process, you can iterate really quickly and polish them down.</p>
-          </li>
-          <li class="loop-step">
-            <p class="loop-kicker">3 · Test on the headset</p>
-            <p>As one person, it's hard to stop and write down what's wrong with a headset on while you're walking through the experience. So a note-taker, <img class="granola" src="images/loading-granola.png" alt="" width="96" height="96">Granola, writes down everything I say as I go. It's been a fabulous way to capture the process.</p>
-          </li>
-          <li class="loop-step">
-            <p class="loop-kicker">4 · Go through the notes</p>
-            <p>Last, I go through the notes and add thoughts or extra points I've uncovered. Then the loop starts again.</p>
-          </li>
-        </ol>
-        <p class="loop-hint" aria-hidden="true">Scroll sideways →</p>
+        <p class="chapter-date">December 2026</p>
+        <h3 id="ch3"><span class="numeral">III.</span>Right now</h3>
+        <figure>
+          <img src="images/loading-webs-tangled.jpg" alt="Seen through the headset in a large lit room: dozens of webs at once, green, blue and gold spheres and lines crossing the whole space, with a card and the search window floating to the right" width="1600" height="900" loading="lazy">
+          <figcaption>Dozens of webs at once, in a much bigger room.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/loading-webs-linked.jpg" alt="A red web around Volkswagen and a blue web of people, joined by one long line that ends at a ringed red Ig Nobel Prize sphere, with a card explaining the prize open in the middle" width="1600" height="900" loading="lazy">
+          <figcaption>A red web and a blue web, linked by a single line.</figcaption>
+        </figure>
       </div>
     </section>
 

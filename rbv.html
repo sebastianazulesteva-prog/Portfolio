@@ -1451,8 +1451,17 @@
         var w = 280, x = r.left + r.width / 2 - w / 2;
         x = Math.max(12, Math.min(x, document.documentElement.clientWidth - w - 12));
         peek.style.left = (x + window.scrollX) + 'px';
-        peek.style.top = (r.top + window.scrollY - 12) + 'px';
-        peek.style.transform = 'translateY(-100%)';
+        // Above the link by default; below it when the window would run up
+        // under the sticky nav or off the top of the screen.
+        var nav = document.querySelector('nav');
+        var ceiling = (nav ? Math.max(0, nav.getBoundingClientRect().bottom) : 0) + 8;
+        if (r.top - 12 - peek.offsetHeight < ceiling) {
+          peek.style.top = (r.bottom + window.scrollY + 12) + 'px';
+          peek.style.transform = 'none';
+        } else {
+          peek.style.top = (r.top + window.scrollY - 12) + 'px';
+          peek.style.transform = 'translateY(-100%)';
+        }
         requestAnimationFrame(function () { peek.classList.add('on'); });
       }
       function hide() {
